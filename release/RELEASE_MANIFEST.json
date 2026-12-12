@@ -1,0 +1,39 @@
+{
+  "input_sha256": {
+    "prospective_v1": {
+      "claims": "53999f4f9999b865643ed63c5f99ba50cb418dd07f00726dcf8bc839082d1f6d",
+      "gold": "a4b8ad31a8fce27af1305aa3f4081856be5daa25ceb2cb2ba2255b0f46ba1dde",
+      "sources": "7cc875c169857dd0febbce1a0e305b7efc67f23668851e3f8fa3ee168f43ff1c",
+      "summary": "7b0f1d47189ab60632db6ed980627359a88cdd2d0e9e13ce8f29b61d72decf85"
+    },
+    "retrospective_v1": {
+      "claims": "0545a0358ca2babe79951678f8b22d8fbeca19b38f9ccd05491967fc3f44f29c",
+      "gold": "1571993da4b2b1f3655e52d40a6802729ae7c632558ff15809ac89539facc283",
+      "sources": "6e758166b2a6a3f75b28008f37af5d2126436f5c9afaaa1a2645bd1b15b75d14",
+      "summary": "62127e812e9ae93b6c85dda440788249e6d9ed48838988a832ac41e433407e6a"
+    }
+  },
+  "output": {
+    "CLAIMS.jsonl": {
+      "bytes": 350078,
+      "sha256": "40cae36d7567482216988e1045517968a3206b2f539d717739230e682a3325c6"
+    },
+    "DATASET_SUMMARY.json": {
+      "bytes": 470,
+      "sha256": "67e961afd737dbd6a7d36b3b2b84ee4f1c3cc43d44947ec50fa2c8177e567439"
+    },
+    "FOLDS.json": {
+      "bytes": 6777,
+      "sha256": "347159189b3fd3c8fe6b92e3c1276260c7a86420f9f4307922ec71c94c3d30c6"
+    },
+    "GOLD.jsonl": {
+      "bytes": 553518,
+      "sha256": "221ed2991a98c9afa863135f5567a156cfefa294d6d3c8d6068a4a7d9675ec2c"
+    },
+    "SOURCE_MANIFEST.json": {
+      "bytes": 152707,
+      "sha256": "8d0225284909ca6936f31fb9259da7dafc167b0489ef62cc230187bff6e779db"
+    }
+  },
+  "schema": "iav-cti-benchmark-release-manifest-v2"
+}

@@ -1,0 +1,18 @@
+{
+  "claims": 796,
+  "group_unit": "report_id",
+  "label_counts": {
+    "NOT_ESTABLISHED": 222,
+    "SUPPORTED": 574
+  },
+  "partition_claim_counts": {
+    "prospective_v1": 120,
+    "retrospective_v1": 676
+  },
+  "primary_metric": "MACRO_F1",
+  "reports": 250,
+  "reports_with_claims": 249,
+  "rights_profile": "METADATA_ONLY_NO_VERBATIM_EXCERPTS_BYOD_REPORTS",
+  "schema": "iav-cti-benchmark-summary-v2",
+  "task": "REPORT_INTERNAL_ATTRIBUTION_EVIDENCE_SUFFICIENCY"
+}
