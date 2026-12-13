@@ -2,11 +2,7 @@
 
 A dataset for **intra-report attribution verification**. Given an attribution claim, can a reader locate passages in the same cyber threat intelligence report that jointly justify the relation, the author's endorsement, and the stated strength and scope?
 
-| Collection | Source reports | Reports with claims | Claims | SUPPORTED | NOT_ESTABLISHED |
-|---|---:|---:|---:|---:|---:|
-| retrospective_v1 | 200 | 199 | 676 | 480 | 196 |
-| prospective_v1 | 50 | 50 | 120 | 94 | 26 |
-| Total | 250 | 249 | 796 | 574 | 222 |
+**IAV-CTI covers 250 public CTI reports and contains 796 human-reviewed attribution claims.** The source manifest includes all catalogued reports, including any with no eligible claim.
 
 ## Reading the data
 
@@ -16,14 +12,14 @@ A dataset for **intra-report attribution verification**. Given an attribution cl
 
 For example, `PRO-FULL-R001-C02` has evidence on pages 2, 3 and 5. The role tags distinguish activity, actor, link, author adoption and modality/scope. A span can have multiple roles. For page counts, deduplicate by claim and page. Hashes identify normalized text spans and do not encode recoverable quotations.
 
-The primary collection uses three-person consensus review. Supported claims have a representative evidence span. The extension uses three independent judgments and a binary majority. Its role-tagged spans can include multiple entries per claim. Treat recorded spans as selected evidence, not exhaustive retrieval targets.
+Each record retains its annotation provenance. The `annotation` field documents consensus review. Where reviewers voted independently, `vote_counts` records the votes and `verdict` gives the majority decision. Evidence spans identify selected passages and may include role labels.
 
-## Choosing a split
+## Evaluation
 
-- **Paper evaluation** uses [PAPER_SPLIT.json](PAPER_SPLIT.json). Map a primary report to its outer fold via `report_assignment`. For each outer fold k in 1–4, use (k+1) modulo 5 for development and the remaining three folds for training. Pool the 540 outer predictions from 159 reports for the main comparison. Fold 0 informed method development. Keep all 120 extension claims separate for transfer evaluation.
-- **Unified benchmark** uses [FOLDS.json](release/FOLDS.json) for grouped cross-validation on the combined release. This is a different experiment. Keep every report in one fold.
+- [PAPER_SPLIT.json](PAPER_SPLIT.json) reproduces the paper protocol. Look up each report in `report_assignment`. For each fold in `outer_evaluation_folds`, use the next fold cyclically for development and the remaining folds for training. Fold 0 informed method design and is excluded from pooled outer predictions. Reserve `transfer_report_ids` for evaluation after freezing the model and thresholds.
+- [FOLDS.json](release/FOLDS.json) provides a separate grouped cross-validation protocol over the full dataset. Keep all claims from a report together.
 
-[DATASET_SUMMARY.json](release/DATASET_SUMMARY.json) gives collection totals. [RELEASE_MANIFEST.json](release/RELEASE_MANIFEST.json) records byte counts and SHA-256 hashes for the five core files in `release/`. The paper split is a separate report-level mapping.
+Use report IDs to join the evaluation files. The dataset records contain no split labels. [DATASET_SUMMARY.json](release/DATASET_SUMMARY.json) gives the dataset totals. [RELEASE_MANIFEST.json](release/RELEASE_MANIFEST.json) records byte counts and SHA-256 hashes for the core files.
 
 ## Source material
 

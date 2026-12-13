@@ -2,16 +2,7 @@
   "fold_count": 5,
   "folds": [
     {
-      "claims": 159,
       "fold": 0,
-      "label_counts": {
-        "NOT_ESTABLISHED": 44,
-        "SUPPORTED": 115
-      },
-      "partition_report_counts": {
-        "prospective_v1": 10,
-        "retrospective_v1": 39
-      },
       "report_ids": [
         "IAV-007",
         "IAV-016",
@@ -62,20 +53,10 @@
         "PRO-FULL-R037",
         "PRO-FULL-R041",
         "PRO-FULL-R044"
-      ],
-      "reports": 49
+      ]
     },
     {
-      "claims": 159,
       "fold": 1,
-      "label_counts": {
-        "NOT_ESTABLISHED": 44,
-        "SUPPORTED": 115
-      },
-      "partition_report_counts": {
-        "prospective_v1": 10,
-        "retrospective_v1": 40
-      },
       "report_ids": [
         "IAV-006",
         "IAV-008",
@@ -127,20 +108,10 @@
         "PRO-FULL-R035",
         "PRO-FULL-R048",
         "PRO-FULL-R049"
-      ],
-      "reports": 50
+      ]
     },
     {
-      "claims": 158,
       "fold": 2,
-      "label_counts": {
-        "NOT_ESTABLISHED": 44,
-        "SUPPORTED": 114
-      },
-      "partition_report_counts": {
-        "prospective_v1": 10,
-        "retrospective_v1": 39
-      },
       "report_ids": [
         "IAV-003",
         "IAV-005",
@@ -191,20 +162,10 @@
         "PRO-FULL-R038",
         "PRO-FULL-R045",
         "PRO-FULL-R047"
-      ],
-      "reports": 49
+      ]
     },
     {
-      "claims": 160,
       "fold": 3,
-      "label_counts": {
-        "NOT_ESTABLISHED": 45,
-        "SUPPORTED": 115
-      },
-      "partition_report_counts": {
-        "prospective_v1": 10,
-        "retrospective_v1": 41
-      },
       "report_ids": [
         "IAV-001",
         "IAV-004",
@@ -257,20 +218,10 @@
         "PRO-FULL-R040",
         "PRO-FULL-R043",
         "PRO-FULL-R050"
-      ],
-      "reports": 51
+      ]
     },
     {
-      "claims": 160,
       "fold": 4,
-      "label_counts": {
-        "NOT_ESTABLISHED": 45,
-        "SUPPORTED": 115
-      },
-      "partition_report_counts": {
-        "prospective_v1": 10,
-        "retrospective_v1": 40
-      },
       "report_ids": [
         "IAV-002",
         "IAV-009",
@@ -322,16 +273,15 @@
         "PRO-FULL-R036",
         "PRO-FULL-R042",
         "PRO-FULL-R046"
-      ],
-      "reports": 50
+      ]
     }
   ],
   "group_unit": "report_id",
-  "schema": "iav-cti-report-grouped-folds-v2",
+  "schema": "iav-cti-report-grouped-folds-v3",
   "seed": "iav-cti-benchmark-v2-grouped-folds-20260811",
   "stratification_targets": [
     "label_counts",
-    "collection_partition",
+    "annotation_protocol",
     "publisher"
   ]
 }

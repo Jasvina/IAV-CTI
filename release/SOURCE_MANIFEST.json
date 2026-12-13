@@ -2,7 +2,6 @@
   "reports": [
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-001.pdf",
       "pdf_sha256": "dc93df29bfc877d11e943ff68a6c1d14dae8cf91027fa44fd74bf969400360c6",
       "publication_date": "2019-01-11",
@@ -15,7 +14,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-002.pdf",
       "pdf_sha256": "9d72c944154fd7697307605c67705d3ba5b7e46283b4628e1feacc6d4e956cd6",
       "publication_date": "2023-11-30",
@@ -28,7 +26,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-003.pdf",
       "pdf_sha256": "3f829773b64e8eeefeb7cb3d236fad88540e5ac47ae0f3e22887608fba220e01",
       "publication_date": "2016-11-09",
@@ -41,7 +38,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-004.pdf",
       "pdf_sha256": "a83b11717a06131eaaae18335faf62b0bf97dbfb70f49e5e2225a3d134e5bbe1",
       "publication_date": "2022-02-07",
@@ -54,7 +50,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-005.pdf",
       "pdf_sha256": "f6b24183e41d39101914ba40317930c1bb8fb3d1f739b58d934d4c185f1f6826",
       "publication_date": "2022-05-09",
@@ -67,7 +62,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-006.pdf",
       "pdf_sha256": "ce97a7dd83cb15fd0264a11d2549237a666640357a276801bff0c911cb26b110",
       "publication_date": "2023-12-13",
@@ -80,7 +74,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-007.pdf",
       "pdf_sha256": "8b44052946aaeca03227f3ff8cb3f2f6e906ba35ab00fb2fa4b27be0dcb8320c",
       "publication_date": "2019-04-10",
@@ -93,7 +86,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-008.pdf",
       "pdf_sha256": "3dc4feae71ef52632a300f1f304b3ff454e152f19d0f0dad2633aa5c808fc87d",
       "publication_date": "2019-07-03",
@@ -106,7 +98,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-009.pdf",
       "pdf_sha256": "525f820fcbc5cea7920e2b8924f47aacab02b54a14e4698a8a355bdd049ef007",
       "publication_date": "2024-08-30",
@@ -119,7 +110,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-010.pdf",
       "pdf_sha256": "6870beb860d7e0d59161c20bc8805c8aa4ff9689adb87e664535a04b7df29a61",
       "publication_date": "2021-11-29",
@@ -132,7 +122,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-011.pdf",
       "pdf_sha256": "e602e05ed790f177e9a382dd28bfec242a941f0d853885546469aaaf02f8ec43",
       "publication_date": "2022-12-01",
@@ -145,7 +134,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-012.pdf",
       "pdf_sha256": "39f96e5c30f2db212ce9392268471084184fb0423947d0370bc32c1c056c009a",
       "publication_date": "2021-08-24",
@@ -158,7 +146,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-013.pdf",
       "pdf_sha256": "0e210caeb47984da8f3c3ca34179daa8f695f45b8255dba3e6ac2c8dcb07e911",
       "publication_date": "2022-05-11",
@@ -171,7 +158,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-014.pdf",
       "pdf_sha256": "9829297b16466fdd09bb7a5c6c8ee07e2c5c432c8e2f2338c3358bdd517009c2",
       "publication_date": "2022-08-10",
@@ -184,7 +170,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-015.pdf",
       "pdf_sha256": "f8ef40d33c4cdf47725a28e3e8d2ac2eb967d8ee6a2bc7ffa9055ffba5db34a4",
       "publication_date": "2023-03-27",
@@ -197,7 +182,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-016.pdf",
       "pdf_sha256": "9b119e89a4e7444bfeb755b7bef8010de9c88decbd8974c160028b72ecfe28c8",
       "publication_date": "2021-06-30",
@@ -210,7 +194,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-017.pdf",
       "pdf_sha256": "5c9620c9868996b2d612920d96026deb3252a36281f44dd052d9d8f1deb3b1ec",
       "publication_date": "2023-09-13",
@@ -223,7 +206,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-018.pdf",
       "pdf_sha256": "2f05425aee9be61a786c8831a85454aa94b644d08fcf61a0d371c1373ef41491",
       "publication_date": "2022-03-21",
@@ -236,7 +218,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-019.pdf",
       "pdf_sha256": "a8197f5e793810ff3a92a118ed791d673c4da5140af7bf3fe1d87162a8ccd734",
       "publication_date": "2024-06-17",
@@ -249,7 +230,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-020.pdf",
       "pdf_sha256": "25bf421a8fd0ddd0348b65e5241d0267c602316e97592b4d3184c5d1095d935c",
       "publication_date": "2019-05-08",
@@ -262,7 +242,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-021.pdf",
       "pdf_sha256": "304c7097b1b527d992c4e14da369de78fb34ab442add5e1ca480e1fdfff979ae",
       "publication_date": "2017-07-31",
@@ -275,7 +254,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-022.pdf",
       "pdf_sha256": "12b797f2bcdfa8655f4ee8be2124d4d4c796dda1d6561ec9109c31c2b9999c78",
       "publication_date": "2017-10-08",
@@ -288,7 +266,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-023.pdf",
       "pdf_sha256": "bd2b3af6fef80fe4baaae307052bea068ebe3a68b19c831db10fd2546b0dcb02",
       "publication_date": "2017-07-26",
@@ -301,7 +278,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-024.pdf",
       "pdf_sha256": "d050cacbef12547af07627745314355ee7cf6cfc225d14c23f0c77a7f9504f21",
       "publication_date": "2018-08-23",
@@ -314,7 +290,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-025.pdf",
       "pdf_sha256": "ec9f813d6c5de53b91c2c27687eea30f9ec1ac5c8cf7204471142237861c125f",
       "publication_date": "2022-01-25",
@@ -327,7 +302,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-026.pdf",
       "pdf_sha256": "42187f9fa2f9b5d87750767d365cdb8ac797262916ba140e98b3982279fc5d32",
       "publication_date": "2023-09-22",
@@ -340,7 +314,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-027.pdf",
       "pdf_sha256": "46c8b4633a86ed10098f7cd1e9b88acfc906fdb64950122a21194ae3f761b4e6",
       "publication_date": "2023-12-18",
@@ -353,7 +326,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-028.pdf",
       "pdf_sha256": "fdcacca78f0e5ea6e9d3d3044c0763d332d290c9d5a4f263b5505b1dec9377fa",
       "publication_date": "2019-04-30",
@@ -366,7 +338,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-029.pdf",
       "pdf_sha256": "5a0ea94d21f186631446e5fe0a5f0198a80db231d1901587e3325a8211de17a0",
       "publication_date": "2022-05-11",
@@ -379,7 +350,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-030.pdf",
       "pdf_sha256": "eb51b6fcd30812dfd002145396bc5e1300500c4aecbcd1e61d8e407ccf4469b8",
       "publication_date": "2023-03-08",
@@ -392,7 +362,6 @@
     },
     {
       "claim_count": 8,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-031.pdf",
       "pdf_sha256": "130c36a55663685e715199b3ea5524cbedce179a1fc0c4cfb9956358de84d382",
       "publication_date": "2024-04-28",
@@ -405,7 +374,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-032.pdf",
       "pdf_sha256": "b33e776851117a74a85d3854ddae0bf80cad060c1a6358f648bece651bb09c14",
       "publication_date": "2024-05-29",
@@ -418,7 +386,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-033.pdf",
       "pdf_sha256": "9d0edc82c83452094d9110ad74a09e03efe88ad9b9e77cb36026aa555f89574d",
       "publication_date": "2017-03-30",
@@ -431,7 +398,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-034.pdf",
       "pdf_sha256": "f146948cb7060cbdab7ee7d49a867971e30ef05c4fb39579562791486b2718c1",
       "publication_date": "2023-09-15",
@@ -444,7 +410,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-035.pdf",
       "pdf_sha256": "4b02febfa6be5fb66264a4f039521f310e98602c6191aaf54af634a733bc9c03",
       "publication_date": "2025-06-27",
@@ -457,7 +422,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-036.pdf",
       "pdf_sha256": "7713b926942d1f23bd945bf1856612ecd7c60319f3cca88742d24719b969b2a9",
       "publication_date": "2026-03-26",
@@ -470,7 +434,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-037.pdf",
       "pdf_sha256": "173de70a4b769c195b877d77ede61eb68850e894e39951e6e1cf4f40466a8d7f",
       "publication_date": "2025-06-12",
@@ -483,7 +446,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-038.pdf",
       "pdf_sha256": "9fa82a27f24ef363ddc3122afe9288ec9dd31664b38a46740025c8eb935a2d27",
       "publication_date": "2025-04-16",
@@ -496,7 +458,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-039.pdf",
       "pdf_sha256": "77798d0e414c87f7a1ca4256a9cdf8a9d442be564b241fc792812b088dcfbbca",
       "publication_date": "2025-06-03",
@@ -509,7 +470,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-040.pdf",
       "pdf_sha256": "39133b8585f7ea652475a5ec0f49a8160ed6a86b1886b3484a5be18f93656028",
       "publication_date": "2025-02-14",
@@ -522,7 +482,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-041.pdf",
       "pdf_sha256": "c092efc0be8d779cb04b5f3faa4b6ad9cbbff91bb1501c58c7d74349e722b39b",
       "publication_date": "2025-10-03",
@@ -535,7 +494,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-042.pdf",
       "pdf_sha256": "2765cc7b31d46812104eed3b68b15246b4a3b380bd84fea38c2d51b2ec4d42e6",
       "publication_date": "2026-01-26",
@@ -548,7 +506,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-043.pdf",
       "pdf_sha256": "7f8f510a42c5ba73e9ada1b6a9feacc348858a000e7ddccc7ea95df6577c99ff",
       "publication_date": "2026-05-11",
@@ -561,7 +518,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-044.pdf",
       "pdf_sha256": "c205ecfc53d83ca3b9f6ed1f112b7b5c4d6171f7483eee405646a97c9c13f651",
       "publication_date": "2026-06-05",
@@ -574,7 +530,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-045.pdf",
       "pdf_sha256": "fc1d4c76350971a01d9dc804d4c789fff909a0b039b6dab26e8ca3c8860ebf12",
       "publication_date": "2025-07-11",
@@ -587,7 +542,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-046.pdf",
       "pdf_sha256": "894ef8734a332af0d46ece896b763e50e5c84d0e31b1b574a9f954876b96b07f",
       "publication_date": "2025-11-12",
@@ -600,7 +554,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-047.pdf",
       "pdf_sha256": "24b9d2ec8730d9307136d9cdb677fdc24fc3922083e7a9773539894cf60e3753",
       "publication_date": "2026-07-16",
@@ -613,7 +566,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-048.pdf",
       "pdf_sha256": "427ca8bb453356e9384b659b548b8d9127485f2a8f182949d1a7647431564432",
       "publication_date": "2025-02-21",
@@ -626,7 +578,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-049.pdf",
       "pdf_sha256": "75f7488b8bd0d81ab970cd7e730f21e55da9e857e244de1efa52a4f2c55d7295",
       "publication_date": "2026-07-15",
@@ -639,7 +590,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-050.pdf",
       "pdf_sha256": "73ea517f32a8bf1e3ce50a867ac1d724e5382d84c1849ae84acebd9ab3e14ae1",
       "publication_date": "2026-02-18",
@@ -652,7 +602,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-051.pdf",
       "pdf_sha256": "f77e9a1811d0e5c24eb6d891da98ecad3014d19a03394fde714c3d5e3191c0eb",
       "publication_date": "2025-12-16",
@@ -665,7 +614,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-052.pdf",
       "pdf_sha256": "ceec64ed43a519de5fb035bd955ea722ffb9ca443888129c9ee3d918d1418fb6",
       "publication_date": "2025-02-21",
@@ -678,7 +626,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-053.pdf",
       "pdf_sha256": "64e6da1b84849a27adfa8209c42bb69eb3a2fde1b52223d56e6b2b2e8f73c3de",
       "publication_date": "2026-07-15",
@@ -691,7 +638,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-054.pdf",
       "pdf_sha256": "19111dd814da1bd6b8fc36fc7147a37e98e513d5a75780adbaa8aef0680f1d4a",
       "publication_date": "2026-06-17",
@@ -704,7 +650,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-055.pdf",
       "pdf_sha256": "17f07c523ecd9d75030436f651779de05d383ffce4be38bf65aa7b96f26c4470",
       "publication_date": "2026-07-28",
@@ -717,7 +662,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-056.pdf",
       "pdf_sha256": "25b1785b59aef866d1ffbaafc1920c009a26131748864fbc67f56e2c0aaef466",
       "publication_date": "2025-02-13",
@@ -730,7 +674,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-057.pdf",
       "pdf_sha256": "9552a8c4c0030e865ef19249a67b16999e05df08992b176db1d8058c2e1742b3",
       "publication_date": "2026-03-10",
@@ -743,7 +686,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-058.pdf",
       "pdf_sha256": "db6fa3ccd7f517819a4a450b955695f19ce5aa1b391d96fc50c54b139a4f2119",
       "publication_date": "2025-08-28",
@@ -756,7 +698,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-059.pdf",
       "pdf_sha256": "8bece5e4f6e3c51a0d947e76aff8e1c35c9f827b7d68434544c24645b4a1e8a3",
       "publication_date": "2025-09-15",
@@ -769,7 +710,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-060.pdf",
       "pdf_sha256": "58c9ea6f90e2f23c1108d1af3d4dee1244abd0b376b9c744e178c1e22d6b7c39",
       "publication_date": "2025-05-08",
@@ -782,7 +722,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-061.pdf",
       "pdf_sha256": "14a3191feee47d5c97a607c18c54cd72f1f11f4a1ad03c019d4e133fb01dd5b9",
       "publication_date": "2025-05-22",
@@ -795,7 +734,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-062.pdf",
       "pdf_sha256": "d797310a5a05617b3983d5d5fa33491529bf7ac4f058c77a7005244ea7845d52",
       "publication_date": "2025-08-12",
@@ -808,7 +746,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-063.pdf",
       "pdf_sha256": "4e0239b8ace05aa83f8ebd842f36da67582f1bcee317ff08911e6a6d89f35b5c",
       "publication_date": "2026-05-26",
@@ -821,7 +758,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-064.pdf",
       "pdf_sha256": "35fa9d008db86d4f9755f45c59c5a2c42c6e912893dbe98f6c69f75bbe0e65a6",
       "publication_date": "2025-06-12",
@@ -834,7 +770,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-065.pdf",
       "pdf_sha256": "0bcefcdf0a53570aa4f31901b73cd806edc1f9a39477842461bab7b5bcca3fce",
       "publication_date": "2026-07-15",
@@ -847,7 +782,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-066.pdf",
       "pdf_sha256": "4d3ab5285d6f269bf1eacd3021841504870e0f6cc72738f50b77959095480c0c",
       "publication_date": "2026-03-16",
@@ -860,7 +794,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-067.pdf",
       "pdf_sha256": "08c2429b17dfe9b1f26f6e8d4336343f32de095a2729c333390b172abfc81711",
       "publication_date": "2026-02-05",
@@ -873,7 +806,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-068.pdf",
       "pdf_sha256": "dec8a9cc220aa980af9e0441599b6e064fa6cb4a1cc087a8d69a1381788bc237",
       "publication_date": "2026-05-22",
@@ -886,7 +818,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-069.pdf",
       "pdf_sha256": "f950c2be768257fbd85c1e3b99034f52a50eb20ec4e01a35122a154561eb0237",
       "publication_date": "2026-03-12",
@@ -899,7 +830,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-070.pdf",
       "pdf_sha256": "210a9be86f3bb94f15ccad02c117151bbe3f4addfed30a06bcbe292292ebc58f",
       "publication_date": "2026-03-26",
@@ -912,7 +842,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-071.pdf",
       "pdf_sha256": "afc4e52b0c5957ca6d7b08fedc43d167153f722d79e0c575580309a20251af02",
       "publication_date": "2026-06-02",
@@ -925,7 +854,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-072.pdf",
       "pdf_sha256": "38a4ab19cdbcb1734be1e349b13c67177ed7a6216d468a353e5dbdec807ea383",
       "publication_date": "2026-03-31",
@@ -938,7 +866,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-073.pdf",
       "pdf_sha256": "010600e20bc744ca7afedf8d63ceb684c6f507c45ce7635be5d33bd8ce34ee69",
       "publication_date": "2025-12-12",
@@ -951,7 +878,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-074.pdf",
       "pdf_sha256": "62e8d09c8b9a9ed01b0be47f98a3a7ffea9852783371d6b3709c904a3055b334",
       "publication_date": "2026-03-06",
@@ -964,7 +890,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-075.pdf",
       "pdf_sha256": "ead2bdb9462e8c8bc7c0fe2d51b5de8edaae787f43ae9ef4f397d907ec43ada6",
       "publication_date": "2026-04-17",
@@ -977,7 +902,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-076.pdf",
       "pdf_sha256": "5173a1901e7cc57d92aeb19c9b04d9e51ab5420cd788f01793fda5dca8f7979e",
       "publication_date": "2026-02-06",
@@ -990,7 +914,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-077.pdf",
       "pdf_sha256": "b4ce1e1d853627380fe3751ab3b1b9835da062bf86a5d36ddc653f02f595465d",
       "publication_date": "2026-07-07",
@@ -1003,7 +926,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-078.pdf",
       "pdf_sha256": "709fdfe4b3e1a5038d037ae092795407d1606268bc073c8604dfa4abb37590fd",
       "publication_date": "2026-05-11",
@@ -1016,7 +938,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-079.pdf",
       "pdf_sha256": "0724f263c7a8167f901c609f21c43399c9f3d63f3a321c331a5127bf59688a06",
       "publication_date": "2026-02-11",
@@ -1029,7 +950,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-080.pdf",
       "pdf_sha256": "04d31e9ebdb98eb7cc0bebb9ac271ce71c807f7080af2fbca105f4645cbe12b7",
       "publication_date": "2026-07-30",
@@ -1042,7 +962,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-081.pdf",
       "pdf_sha256": "655135b723be0f44ffae78840dc451daedbbcf088d363ec5c00f20fa042fee74",
       "publication_date": "2026-05-22",
@@ -1055,7 +974,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-082.pdf",
       "pdf_sha256": "85dfa91b86aed4e8759a94f58b6d942306522c19aff2af7c0aa3130a34f867a7",
       "publication_date": "2026-05-28",
@@ -1068,7 +986,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-083.pdf",
       "pdf_sha256": "d658103eb6e7a98626cb78cebe09a29947031f69ee5a36e8cc1bb7ade289364c",
       "publication_date": "2026-06-08",
@@ -1081,7 +998,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-084.pdf",
       "pdf_sha256": "b8d554c8fee1b91cc10d733c81b03186333e8bd5281e6dae93cb793ddd66ddf6",
       "publication_date": "2026-03-16",
@@ -1094,7 +1010,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-085.pdf",
       "pdf_sha256": "fce9d7598cb60715f5ae19f6fc744f88aa76f44e23aa635216036d9b5f6d49dc",
       "publication_date": "2026-07-23",
@@ -1107,7 +1022,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-086.pdf",
       "pdf_sha256": "dd1ec3eb5e33ef788f443c462d3ce605970baa2caeb3f6354aef95acf25b1b1f",
       "publication_date": "2026-01-29",
@@ -1120,7 +1034,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-087.pdf",
       "pdf_sha256": "3a9d0b61507231f5ad542c94b7bebe028d61c4d9db8adb93268fbc875edc381f",
       "publication_date": "2026-04-30",
@@ -1133,7 +1046,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-088.pdf",
       "pdf_sha256": "76a14943077797966bb341ff743fc806527920de9ccfa3f5edcfb13c2e69bb5c",
       "publication_date": "2026-07-03",
@@ -1146,7 +1058,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-089.pdf",
       "pdf_sha256": "4687796b7bc7a6f05a00f17dca1b2fffd40b036138d9e07de93555270e22785d",
       "publication_date": "2026-06-08",
@@ -1159,7 +1070,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-090.pdf",
       "pdf_sha256": "7285c77251e61372b802c018d0d96c083a3b3564c7125380342b99828d7f75be",
       "publication_date": "2025-08-18",
@@ -1172,7 +1082,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-091.pdf",
       "pdf_sha256": "9d8e9df6737e1ba717351330b9712ca6c8358f555c3d9fe28fc73fbe5d0a8cdd",
       "publication_date": "2025-03-06",
@@ -1185,7 +1094,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-092.pdf",
       "pdf_sha256": "591b5a1fba5b48df4c6c6499248b3a61e0c03927fcf70693cba0125a3d5f697b",
       "publication_date": "2026-05-28",
@@ -1198,7 +1106,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-093.pdf",
       "pdf_sha256": "1757e88e0e880367833491f21aeaa5a71f3aaefd846078cd66eed4a065d21c07",
       "publication_date": "2026-04-16",
@@ -1211,7 +1118,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-094.pdf",
       "pdf_sha256": "55c93ec43ade64697c90f87396ea5e31f17d641af8f3840de62c925cefcdc8ef",
       "publication_date": "2026-07-31",
@@ -1224,7 +1130,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-095.pdf",
       "pdf_sha256": "e0a8a0b1e31487ccc0a047847e909bda96cc881847d83f96163083d4b4d78b4b",
       "publication_date": "2026-06-18",
@@ -1237,7 +1142,6 @@
     },
     {
       "claim_count": 7,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-096.pdf",
       "pdf_sha256": "487276de5f085fbf9fd71510ae5126598aa2450542aa90db3d8835172ba17a3b",
       "publication_date": "2025-05-29",
@@ -1250,7 +1154,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-097.pdf",
       "pdf_sha256": "1189161c7eadac1348ccd86569d198349a4ccd14898541eca706e19624c3b976",
       "publication_date": "2025-07-22",
@@ -1263,7 +1166,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-098.pdf",
       "pdf_sha256": "bc3e52b4bce056c88325d72bb7d711fd99054929c2c3f167c3d0c30edac26b02",
       "publication_date": "2025-08-27",
@@ -1276,7 +1178,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-099.pdf",
       "pdf_sha256": "cadfc77397422c9cecffc745642b46079cb6753c4322e6f0c70bab6e287bd1aa",
       "publication_date": "2025-05-21",
@@ -1289,7 +1190,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-100.pdf",
       "pdf_sha256": "76a38e49e5c207f7a521d4cb46b19c39c7947c11be7c239559c29aa65f919aad",
       "publication_date": "2025-02-12",
@@ -1302,7 +1202,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-101.pdf",
       "pdf_sha256": "07316bf087333cdf789bb7fde517368a09240d964fd9ca17c79e923a64633913",
       "publication_date": "2026-06-08",
@@ -1315,7 +1214,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-102.pdf",
       "pdf_sha256": "91b6eb4985651184b3d5fe4634dc4e74fba348ddaddf46253aa74be75a7da130",
       "publication_date": "2026-03-06",
@@ -1328,7 +1226,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-103.pdf",
       "pdf_sha256": "1e756f6fac994707c2623f8bd994715a5642695d32db3ca1713a248c612243d6",
       "publication_date": "2026-01-14",
@@ -1341,7 +1238,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-104.pdf",
       "pdf_sha256": "17c65b3a08392ee416e6a05f961a948b1b78431f0b6135a30596073765cbc83b",
       "publication_date": "2026-04-30",
@@ -1354,7 +1250,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-105.pdf",
       "pdf_sha256": "8983d7eaf5b39ecd91391a79272af96f92eaf4eca88248a67406cd95f95b7327",
       "publication_date": "2025-03-13",
@@ -1367,7 +1262,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-106.pdf",
       "pdf_sha256": "45e698e9562244c156f7aa9bb3d8e6bc5bbb88d793a6632e2650664ed9a6ba77",
       "publication_date": "2026-05-18",
@@ -1380,7 +1274,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-107.pdf",
       "pdf_sha256": "2876f88db20d1e3b2a1344c4bdec086154d1bbe15a1591bafdfbd5c66af4bda7",
       "publication_date": "2026-05-30",
@@ -1393,7 +1286,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-108.pdf",
       "pdf_sha256": "6f49a34e90a16012f6010ddfbb2ca90f411dd717527bfa474cc2404f3e4b046d",
       "publication_date": "2026-03-04",
@@ -1406,7 +1298,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-109.pdf",
       "pdf_sha256": "49520be7cb92983ac58afaaed22dcc753bc54f65f6d3eb0c9affd5687f3f596a",
       "publication_date": "2025-04-03",
@@ -1419,7 +1310,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-110.pdf",
       "pdf_sha256": "12a6a3222a1f2c41551d29534201c943125422668506f24395d74211761ee85f",
       "publication_date": "2025-05-27",
@@ -1432,7 +1322,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-111.pdf",
       "pdf_sha256": "70885567c73ed1a4d46cceef571cae825aed3d6662b00adecdd31237f4f8b51d",
       "publication_date": "2026-04-01",
@@ -1445,7 +1334,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-112.pdf",
       "pdf_sha256": "6788552f056b1fa17724a438b613b018c8cf5e8a00e56cbae5ba7424fdec8d9c",
       "publication_date": "2026-03-12",
@@ -1458,7 +1346,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-113.pdf",
       "pdf_sha256": "3d53473ac73be1af3880b083fe1f02086a5df70dcfb4866d9b9e1294440b80cc",
       "publication_date": "2026-02-02",
@@ -1471,7 +1358,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-114.pdf",
       "pdf_sha256": "e9a7d8729ab4815abce90e55ea7b5fdfe7b01df8e2d7e83ff1279f7b060e0e60",
       "publication_date": "2026-05-14",
@@ -1484,7 +1370,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-115.pdf",
       "pdf_sha256": "91c828384094593bb55b2e7ba313ac51b87002d3da8a69587c89a348bd7d6a68",
       "publication_date": "2025-10-07",
@@ -1497,7 +1382,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-116.pdf",
       "pdf_sha256": "c3a824937a13223af0283c993e47dd2d23b2e55e144afc5330df1a5a2ccde533",
       "publication_date": "2025-02-14",
@@ -1510,7 +1394,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-117.pdf",
       "pdf_sha256": "ad2792b0661726167d02779e0a0ae70057c2d99f39d86ee870547d83321a262c",
       "publication_date": "2025-01-16",
@@ -1523,7 +1406,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-118.pdf",
       "pdf_sha256": "25ce84d24f554d6f945a2bfcea283f2d0c9461dbab78b09f0f1fc5cd0da6a78a",
       "publication_date": "2025-07-31",
@@ -1536,7 +1418,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-119.pdf",
       "pdf_sha256": "a3e05075356929d369566a5d3b0939af6e1eff69cbc2aa3fa97aa4771051e336",
       "publication_date": "2026-04-06",
@@ -1549,7 +1430,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-120.pdf",
       "pdf_sha256": "23230a1218b716598894264a39039975f0ab98322f8a6b228d6814f211b7913b",
       "publication_date": "2025-10-09",
@@ -1562,7 +1442,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-121.pdf",
       "pdf_sha256": "336ccef9ae8cbb35230effaced34d2af5222a5e63dba2e28fe5a73d5d04d8428",
       "publication_date": "2025-05-12",
@@ -1575,7 +1454,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-122.pdf",
       "pdf_sha256": "aaba7019cf445e087da7c56860e777b05e2a7c7ac2ef1f95ba3d33070b08bd74",
       "publication_date": "2026-03-25",
@@ -1588,7 +1466,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-123.pdf",
       "pdf_sha256": "d0e8db5f202ae05811ad1a689b1001dd5b551a1bccabf84ccfb2860b5a82d0ee",
       "publication_date": "2026-05-19",
@@ -1601,7 +1478,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-124.pdf",
       "pdf_sha256": "bb7597a95c3c5b1d10102335c065b76f9bae62352b471fc22aad4f80ec51c6cc",
       "publication_date": "2026-04-09",
@@ -1614,7 +1490,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-125.pdf",
       "pdf_sha256": "a82d2dc9e63402eb55e002069e352bbe9a494e59e2df48b5988fcbf1372e3b41",
       "publication_date": "2025-10-06",
@@ -1627,7 +1502,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-126.pdf",
       "pdf_sha256": "393ee123b7ea33d42e6ddd486b2700535c3a8620701fb4efc51d5d85326473f7",
       "publication_date": "2025-03-05",
@@ -1640,7 +1514,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-127.pdf",
       "pdf_sha256": "bf2662f2b079bb33d8ff1d759c549f55343a7fd9a2c7d777582864f8e55e4cad",
       "publication_date": "2026-04-21",
@@ -1653,7 +1526,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-128.pdf",
       "pdf_sha256": "6eba92407417b6120970195985dff5c57af12cd9cac646f1ba182ffefb719747",
       "publication_date": "2026-07-13",
@@ -1666,7 +1538,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-129.pdf",
       "pdf_sha256": "5e569a672b595946ac31dc47a63d9354ffe0488cf4f857728b040f95abbfd7fd",
       "publication_date": "2026-07-06",
@@ -1679,7 +1550,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-130.pdf",
       "pdf_sha256": "5d73a81267cdbbf99db29742c3acef24c82014d1406c2ad95761b1b605ca28b6",
       "publication_date": "2025-06-30",
@@ -1692,7 +1562,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-131.pdf",
       "pdf_sha256": "45e21e360cdeced037d919bb2932d140d4d0f6d1fc290dbb91c0de85f34e44e1",
       "publication_date": "2026-03-02",
@@ -1705,7 +1574,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-132.pdf",
       "pdf_sha256": "fcef44fba31cb2a97b7a1bbfbc7756ca62d8bbd2785c734f21ddd407e7dfc9e9",
       "publication_date": "2026-07-10",
@@ -1718,7 +1586,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-133.pdf",
       "pdf_sha256": "80b1710488bdb75d5af69499c060f814c82a36cfa21d12989de1294f21d8ca56",
       "publication_date": "2026-06-22",
@@ -1731,7 +1598,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-134.pdf",
       "pdf_sha256": "e0315c2df7a61b070a73c9f98b41b00d7106327f8563d7e97378cabf7edf6149",
       "publication_date": "2026-05-07",
@@ -1744,7 +1610,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-135.pdf",
       "pdf_sha256": "3edaf0fad206aa04d30b5de1c24da2814daa6e6d37ef7ac5f7f88f23752cc346",
       "publication_date": "2025-10-14",
@@ -1757,7 +1622,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-136.pdf",
       "pdf_sha256": "ad8bd95db3a1cda60984ab14d6398d3b2b9917a0e56b7a601f9bbbe48945a458",
       "publication_date": "2026-05-22",
@@ -1770,7 +1634,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-137.pdf",
       "pdf_sha256": "74f6df57885de71fdb4c617d82fc0c7eeba189432303f00d6b80e9f8af3e7f44",
       "publication_date": "2026-04-01",
@@ -1783,7 +1646,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-138.pdf",
       "pdf_sha256": "b3bc30367ab09ae442381d0bb2b774d99f4663f13b46c9659f4e30df2c8f59f6",
       "publication_date": "2026-03-26",
@@ -1796,7 +1658,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-139.pdf",
       "pdf_sha256": "4fbb31f14b9ae79ffb8dd1a87d14fac0dedbeeaa77be87056c6f66300708288e",
       "publication_date": "2026-05-26",
@@ -1809,7 +1670,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-140.pdf",
       "pdf_sha256": "bbd5ab154b859dcd398c02a0ca442b561853065b50caac017cfe6d7437a93e17",
       "publication_date": "2026-02-06",
@@ -1822,7 +1682,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-141.pdf",
       "pdf_sha256": "dbd11cfbe1d2cb2bab59fe90c3c8153c106be2354e8d938d9ed599f79871046b",
       "publication_date": "2026-06-30",
@@ -1835,7 +1694,6 @@
     },
     {
       "claim_count": 7,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-142.pdf",
       "pdf_sha256": "bb8026421ec38b4f47c5f6fa8d348948c1281671e43e297c3edf4ca027bb19a2",
       "publication_date": "2026-06-26",
@@ -1848,7 +1706,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-143.pdf",
       "pdf_sha256": "3115de1b7c3076ac389df02748d63f69eb1748ea03f8b944943c02cff740383c",
       "publication_date": "2026-06-16",
@@ -1861,7 +1718,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-144.pdf",
       "pdf_sha256": "64e1ee66cd5de8cdd9014ece196bddfb83014822852c4874ff05d12ac6629f80",
       "publication_date": "2026-06-06",
@@ -1874,7 +1730,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-145.pdf",
       "pdf_sha256": "31bbecbc98d1c0d8aae32ced0d9375fcf024a297fbfcc65ada673e09818cb889",
       "publication_date": "2026-05-12",
@@ -1887,7 +1742,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-146.pdf",
       "pdf_sha256": "0727299945527ff0ae56f03173ade9db59330368da7bcb3ed49b87059759de5b",
       "publication_date": "2026-03-19",
@@ -1900,7 +1754,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-147.pdf",
       "pdf_sha256": "c75ec9c95042bfec559ab92abb060976232fb9b34a52d37b7004ef5918e58db2",
       "publication_date": "2026-03-17",
@@ -1913,7 +1766,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-148.pdf",
       "pdf_sha256": "f2155d8fc966e786d1b1022f3f35e17b642156892b02c870279ba3b32a48e96c",
       "publication_date": "2026-03-06",
@@ -1926,7 +1778,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-149.pdf",
       "pdf_sha256": "250fbf65a804ecc8f989502a61a660589374690c9ef5bb3a77e69a064d525cd5",
       "publication_date": "2026-02-26",
@@ -1939,7 +1790,6 @@
     },
     {
       "claim_count": 7,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-150.pdf",
       "pdf_sha256": "369c03b61cc4517dbd0f7fc5f32a97445195f224449eacbcbff66b4c6d40bb19",
       "publication_date": "2026-02-13",
@@ -1952,7 +1802,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-151.pdf",
       "pdf_sha256": "9607db1fe18def9c4da311bf6d1bbc4ac3f7c5b1c989ca70722215f9a3850cb3",
       "publication_date": "2026-02-10",
@@ -1965,7 +1814,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-152.pdf",
       "pdf_sha256": "88c7e91350db3bf2ed4c89b461be89208336ca73802f629bbe2487194605d73a",
       "publication_date": "2025-11-18",
@@ -1978,7 +1826,6 @@
     },
     {
       "claim_count": 7,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-153.pdf",
       "pdf_sha256": "6d226bbe30399503533116b556e11f7387dec3665f3a7d3419438aa833565933",
       "publication_date": "2025-11-06",
@@ -1991,7 +1838,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-154.pdf",
       "pdf_sha256": "1e2c76686f37ce23138fd8523acddb9347eb9bf595a8063f346521c970fd7b34",
       "publication_date": "2025-10-17",
@@ -2004,7 +1850,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-155.pdf",
       "pdf_sha256": "c7b8a51b42f489e504311d0e8cf829c931192596cac6c615791b98284837d904",
       "publication_date": "2025-10-17",
@@ -2017,7 +1862,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-156.pdf",
       "pdf_sha256": "78ab7debc2cfcc8ba88d944e8656edf3be5918217d1d4d85d0f50dca2b5b120a",
       "publication_date": "2025-10-10",
@@ -2030,7 +1874,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-157.pdf",
       "pdf_sha256": "cc031d84a82f6ff391e0576821954812fb0114bfc89c1809f5df21a3366e0e52",
       "publication_date": "2025-10-01",
@@ -2043,7 +1886,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-158.pdf",
       "pdf_sha256": "2be02135a12092037580c8aadb5f8b2ceb44a5e4c3014c525845adcc1913997b",
       "publication_date": "2025-08-26",
@@ -2056,7 +1898,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-159.pdf",
       "pdf_sha256": "1da4ca5178804170221dc99bd9269085ee064f4cc8c515da6acd80852afdc831",
       "publication_date": "2025-07-24",
@@ -2069,7 +1910,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-160.pdf",
       "pdf_sha256": "6b928cae3837deaa9ad60ce33a575d4d2b5ab6979e7e97b1c1f90df8c6e2b0d6",
       "publication_date": "2025-06-05",
@@ -2082,7 +1922,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-161.pdf",
       "pdf_sha256": "9364e7d9480ea90f9eb7668bf6846a07b7d017f9400d708c575bdc38c02b578f",
       "publication_date": "2025-05-07",
@@ -2095,7 +1934,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-162.pdf",
       "pdf_sha256": "1dfce50014a71477bf9377d043fe83d36cbd9a213f0f26e36effd0cb09c74e3e",
       "publication_date": "2025-04-29",
@@ -2108,7 +1946,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-163.pdf",
       "pdf_sha256": "e3e35cbbc092dbeda4b7a0b89eada5c155c9cd78256996dc8d57ef01013f2fdf",
       "publication_date": "2025-03-12",
@@ -2121,7 +1958,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-164.pdf",
       "pdf_sha256": "a4dcd5ccc1f5e4a814368a9e333e33a8cbcfedda29d26f40455762b0e7e11bb9",
       "publication_date": "2025-02-20",
@@ -2134,7 +1970,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-165.pdf",
       "pdf_sha256": "4bc7ee7752c089e93d7feacd804755394aa83649e77580f28eab565dd680ee17",
       "publication_date": "2025-02-12",
@@ -2147,7 +1982,6 @@
     },
     {
       "claim_count": 8,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-166.pdf",
       "pdf_sha256": "e5bcc85e20717a03d71521c4e79275f0e3d3c4f1877a54869c856bc5137a37c9",
       "publication_date": "2025-01-30",
@@ -2160,7 +1994,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-167.pdf",
       "pdf_sha256": "f550e533d8f344701a31df7c2af72c660c1977e8a97d164e1357936b82d054a3",
       "publication_date": "2025-01-09",
@@ -2173,7 +2006,6 @@
     },
     {
       "claim_count": 1,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-168.pdf",
       "pdf_sha256": "241a8ae455394969ac31c744dbea3f7c39ace67249104fb3fd895bbb294a6e93",
       "publication_date": "2024-10-29",
@@ -2186,7 +2018,6 @@
     },
     {
       "claim_count": 7,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-169.pdf",
       "pdf_sha256": "d912ff1eb1471ca9ade14bff5bf3810c261da5f7e87bddb734ca913967d48442",
       "publication_date": "2024-09-20",
@@ -2199,7 +2030,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-170.pdf",
       "pdf_sha256": "56034143361befe54132af477ae526e16b98a061a61d70f89663cf29bb21448b",
       "publication_date": "2024-07-30",
@@ -2212,7 +2042,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-171.pdf",
       "pdf_sha256": "e14c8125de585c00b60df953ec1168a2b3327ea795ef8ae3ad00caa5afe7f5e8",
       "publication_date": "2024-07-26",
@@ -2225,7 +2054,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-172.pdf",
       "pdf_sha256": "d9619a6d2186809a8c42622f816a7319e5cd9110a32296cd7c8bc37ada164c59",
       "publication_date": "2024-07-09",
@@ -2238,7 +2066,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-173.pdf",
       "pdf_sha256": "77a6dd0350dc73e487a3ab66a80ba5e41eb50fe28ed42e6528e8ccee9e649d15",
       "publication_date": "2024-06-19",
@@ -2251,7 +2078,6 @@
     },
     {
       "claim_count": 0,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-174.pdf",
       "pdf_sha256": "20fdfed46a75ab41de50612533a4722993cec6caff8ab9da01468561eeb3a5a8",
       "publication_date": "2024-06-14",
@@ -2264,7 +2090,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-175.pdf",
       "pdf_sha256": "39afed13cfb0c88909dd00ae0f4642c09e4c5d0a2a01853363009de2cb606bde",
       "publication_date": "2024-06-11",
@@ -2277,7 +2102,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-176.pdf",
       "pdf_sha256": "c30a3671b16233756512b4fb7ee8fbdb01d89aa1454ed1f401bc092bd4fbeea6",
       "publication_date": "2024-06-06",
@@ -2290,7 +2114,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-177.pdf",
       "pdf_sha256": "f76f344879147ae3f60d4150bbd50929ea69bc20fd91c2071d514c6ea74efbc6",
       "publication_date": "2024-06-04",
@@ -2303,7 +2126,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-178.pdf",
       "pdf_sha256": "87153eb4a9c76bafea5a8bac841feebefc5f9ff323a513341c79f50330ccf451",
       "publication_date": "2024-05-02",
@@ -2316,7 +2138,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-179.pdf",
       "pdf_sha256": "fbe78bdd4688f58a5b52969d22065336d57f2dc373dd40a7ecc9b804c8814e3d",
       "publication_date": "2024-04-26",
@@ -2329,7 +2150,6 @@
     },
     {
       "claim_count": 7,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-180.pdf",
       "pdf_sha256": "950de9730a9fad4d38d71e188319d6160457b43afc931538087f06a06f7c8159",
       "publication_date": "2024-04-05",
@@ -2342,7 +2162,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-181.pdf",
       "pdf_sha256": "8a44fb9989f0c773fd67aaa57b50df3b6507274d4afdae976ae1aa54335d1b08",
       "publication_date": "2024-03-22",
@@ -2355,7 +2174,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-182.pdf",
       "pdf_sha256": "4d6a8615f9194c1292ac3dd21eb1bfc67f4a8b41f592e6f3cc29ac586ce69939",
       "publication_date": "2024-03-21",
@@ -2368,7 +2186,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-183.pdf",
       "pdf_sha256": "1bd697be2b177975d5379421c4ee59b36a39fc1c83ebd1665ade9de4db78dbee",
       "publication_date": "2024-02-27",
@@ -2381,7 +2198,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-184.pdf",
       "pdf_sha256": "83925c262ef440237203acbe84f4cc0d4cc9309290981919f9c78ee8520701de",
       "publication_date": "2024-02-27",
@@ -2394,7 +2210,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-185.pdf",
       "pdf_sha256": "2c5f3abd7155cddf9ca39bd38530cfdc108e2dfbadf959ffe399cb79569e9df4",
       "publication_date": "2024-01-31",
@@ -2407,7 +2222,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-186.pdf",
       "pdf_sha256": "3a797f914d2bdb4dfa7ef1e4036571a62e351794e691b595ac2dc66e3d000faa",
       "publication_date": "2024-01-30",
@@ -2420,7 +2234,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-187.pdf",
       "pdf_sha256": "43811dafde9d94ef5c71fa96527b01d7ff6e5b32788e6342fae87d2f99caabba",
       "publication_date": "2023-12-14",
@@ -2433,7 +2246,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-188.pdf",
       "pdf_sha256": "29dfb0b202af1bcecc536ff1aa5c7ba7000313439ca88ff54b40c841a1ed7f34",
       "publication_date": "2023-11-09",
@@ -2446,7 +2258,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-189.pdf",
       "pdf_sha256": "0f3cef549d0270b3b058d763f27bdf123f7208afb4d1ed3ce5a6ae31c281a611",
       "publication_date": "2023-10-10",
@@ -2459,7 +2270,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-190.pdf",
       "pdf_sha256": "0ba0e45f4e1624b8af8c52e1e208a0e8705c4c6cd0f525ec0916ea86a2cf363f",
       "publication_date": "2023-09-21",
@@ -2472,7 +2282,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-191.pdf",
       "pdf_sha256": "eee69ddf393cfa216ee1de1ee09d8544094e552a44077bf3aa4949d2ec2b221f",
       "publication_date": "2023-09-14",
@@ -2485,7 +2294,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-192.pdf",
       "pdf_sha256": "44c7c4b3bbe4ac47c3df801d0a27bc14dfeb46a4972e9c12a3c275569f838b8c",
       "publication_date": "2023-07-24",
@@ -2498,7 +2306,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-193.pdf",
       "pdf_sha256": "fffae65789e3ca2962323a306471f88b77b554cfce6a1e002d3cd11ad9e32e81",
       "publication_date": "2023-07-18",
@@ -2511,7 +2318,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-194.pdf",
       "pdf_sha256": "939c72b906f2b4b94a070e0de6b2c9d20fb77d40edc5eac487468dc383762a10",
       "publication_date": "2023-07-12",
@@ -2524,7 +2330,6 @@
     },
     {
       "claim_count": 3,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-195.pdf",
       "pdf_sha256": "78f264cf0379cf52ea05801fd2df90b59c9006007b932d4b1f4f59c3bdf7ff5b",
       "publication_date": "2023-06-15",
@@ -2537,7 +2342,6 @@
     },
     {
       "claim_count": 4,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-196.pdf",
       "pdf_sha256": "91980f44721a7f8a63f89f1989ec099e9706680e9875245f817d15876f0bdb38",
       "publication_date": "2023-06-13",
@@ -2550,7 +2354,6 @@
     },
     {
       "claim_count": 2,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-197.pdf",
       "pdf_sha256": "10122e94814af96b9f8803a49e4990fd83f91cd33aa2219ea08a0370119012dd",
       "publication_date": "2023-06-02",
@@ -2563,7 +2366,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-198.pdf",
       "pdf_sha256": "183f4c299635a6839a50a64b62b20821187e97cee0aa5e139537d5443da4b21b",
       "publication_date": "2023-04-20",
@@ -2576,7 +2378,6 @@
     },
     {
       "claim_count": 6,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-199.pdf",
       "pdf_sha256": "780de056ee49c4e54e2a8444380335a554bdd94ada7e62af3e4b76be6519517b",
       "publication_date": "2023-03-20",
@@ -2589,7 +2390,6 @@
     },
     {
       "claim_count": 5,
-      "collection_partition": "retrospective_v1",
       "pdf_file": "pdf/IAV-200.pdf",
       "pdf_sha256": "32d0c93c7e187795252af48e1012965883fe962e15051cf406fbd91cf450f063",
       "publication_date": "2023-03-16",
@@ -2601,7 +2401,6 @@
       "title": "Fortinet Zero-Day and Custom Malware Used by Suspected Chinese Actor in Espionage Operation | Google Cloud Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R001.pdf",
       "pdf_sha256": "811756c46c732b48dd2e0280ea4fca41e0488747339cce3411acabfad93ee636",
@@ -2612,7 +2411,6 @@
       "title": "On the Hunt for FIN7: Pursuing an Enigmatic and Evasive Global Criminal Operation | Mandiant | Google Cloud Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R002.pdf",
       "pdf_sha256": "f35f14179ca86b5265f9819950fc46f4e1adbc6cea811f7bc4d081c13560db81",
@@ -2623,7 +2421,6 @@
       "title": "To HADES and Back: UNC2165 Shifts to LOCKBIT to Evade Sanctions | Mandiant | Google Cloud Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R003.pdf",
       "pdf_sha256": "706b7f6697434925d3befc0d71d9ea93e163218b1feae1270e6aa3fbe9d756bd",
@@ -2634,7 +2431,6 @@
       "title": "MobileIron Log4Shell Exploitation Survey | Forged in Fire | Google Cloud Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R004.pdf",
       "pdf_sha256": "f90eb929cb0b088cd04cccd092abb472eadb98dd751af5fe5f5d6016c510a090",
@@ -2645,7 +2441,6 @@
       "title": "So Unchill: Melting UNC2198 ICEDID to Ransomware Operations | Mandiant | Google Cloud Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R005.pdf",
       "pdf_sha256": "315bd9ac983aae238a2acf33d4e006166516b4ab578726792e60677fe2b764a4",
@@ -2656,7 +2451,6 @@
       "title": "FIN13: A Cybercriminal Threat Actor Focused on Mexico | Mandiant | Google Cloud Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R006.pdf",
       "pdf_sha256": "c01da0ade71d467d13c2bb0ab16bbb640696ad19d2ecd4dfda78f295c45e052a",
@@ -2667,7 +2461,6 @@
       "title": "APT41 Targeting U.S. State Government Networks | Mandiant | Google Cloud Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R007.pdf",
       "pdf_sha256": "5a6a72c12ab436e4ec7813f75e0f63245fe60311b08ec9e33594ec180b611128",
@@ -2678,7 +2471,6 @@
       "title": "Cyber Espionage is Alive and Well: APT32 and the Threat to Global Corporations | Mandiant | Google Cloud Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R008.pdf",
       "pdf_sha256": "bee933bff58e0a5a603c4d0ce928cf261fef285df674fac86205b435da3e429e",
@@ -2689,7 +2481,6 @@
       "title": "Responses to Russia's Invasion of Ukraine Likely to Spur Retaliation | Mandiant | Google Cloud Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R009.pdf",
       "pdf_sha256": "54e942e0ec360382bf317717a6d77bdf256092463e598bb9b9eb318cf1560923",
@@ -2700,7 +2491,6 @@
       "title": "APT33 Targets Aerospace & Energy Sectors | Spear Phishing | Google Cloud Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R010.pdf",
       "pdf_sha256": "f9a2fcf489895f932ecda43562c1820f1fcea7d826a353cd3431e38476a4fab7",
@@ -2711,7 +2501,6 @@
       "title": "UNC1151 Assessed with High Confidence to have Links to Belarus, Ghostwriter Campaign Aligned with Belarusian Government Interests | Google Cloud Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R011.pdf",
       "pdf_sha256": "ae49f9ab9245e553a73e1805c8f4a2f041ed10c0a7a9c108ec5c68f04a25e55d",
@@ -2722,7 +2511,6 @@
       "title": "Inside an AI‑enabled device code phishing campaign | Microsoft Security Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R012.pdf",
       "pdf_sha256": "d11f99d049902c8943a530c353062d0f145e0c88eb0d2c040257af36f2da9f61",
@@ -2733,7 +2521,6 @@
       "title": "Threat actor abuse of AI accelerates from tool to cyberattack surface | Microsoft Security Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R013.pdf",
       "pdf_sha256": "0bdffef7272be0356d1f8355e58ed1690b1e8d43636d6112cccaf20b8b5208df",
@@ -2744,7 +2531,6 @@
       "title": "Think before you Click(Fix): Analyzing the ClickFix social engineering technique | Microsoft Security Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R014.pdf",
       "pdf_sha256": "792ff5ffabfd549373142b1fbe50782624c9ac64e98ea5a444ae67b330fcc075",
@@ -2755,7 +2541,6 @@
       "title": "Protecting customers from Octo Tempest attacks across multiple industries | Microsoft Security Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R015.pdf",
       "pdf_sha256": "0edf67f1d25e9fefb619061850d872d2d98063d9e9ca82c5221c5c69c41f69f8",
@@ -2766,7 +2551,6 @@
       "title": "Unveiling RIFT: Enhancing Rust malware analysis through pattern matching | Microsoft Security Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R016.pdf",
       "pdf_sha256": "7be76b65887437342be5cf1ad73995ac4a0e1059c0157126a809b5f24702d9dc",
@@ -2777,7 +2561,6 @@
       "title": "Understanding the threat landscape for Kubernetes and containerized assets | Microsoft Security Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R017.pdf",
       "pdf_sha256": "9ca7dd9b4cfcec57268afa6cca915d10d423d02261f527b8e70f2a30a8c609cb",
@@ -2788,7 +2571,6 @@
       "title": "Cyber Signals Issue 9 | AI-powered deception: Emerging fraud threats and countermeasures | Microsoft Security Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R018.pdf",
       "pdf_sha256": "76633a79ecfb74ced278d0a0bae6bfb5b75a6de4f77f7fb77839674a29138c4c",
@@ -2799,7 +2581,6 @@
       "title": "Exploitation of CLFS zero-day leads to ransomware activity | Microsoft Security Blog"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R019.pdf",
       "pdf_sha256": "73c251a56bbb9fc91e1e7a30ba22cb99d3f50da133eb61718e5591ed70d2440e",
@@ -2810,7 +2591,6 @@
       "title": "Security brief: tax scams aim to steal funds from taxpayers | Proofpoint US"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R020.pdf",
       "pdf_sha256": "075e7eb684fe0ca9765a125b9795469bf326daa00a7388172ecd70922530a7e8",
@@ -2821,7 +2601,6 @@
       "title": "Crossed wires: a case study of Iranian espionage and attribution | Proofpoint US"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R021.pdf",
       "pdf_sha256": "af13678b8ac27cb8c1bbaea62335149a1b7b23f5886270f5d5e42560cc2ea23b",
@@ -2832,7 +2611,6 @@
       "title": "Proofpoint releases innovative detections for threat hunting: PDF Object Hashing | Proofpoint US"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R022.pdf",
       "pdf_sha256": "f4cd9033cdc167df632d3b8da3701c0642b99f3afde35f76ac075259a9dd2061",
@@ -2843,7 +2621,6 @@
       "title": "Microsoft OAuth App Impersonation Campaign Leads to MFA Phishing | Proofpoint US"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R023.pdf",
       "pdf_sha256": "2ee7c5778132f8a8205f35b50dd6bdf27cf28588d76ea21ed6a482697b673a55",
@@ -2854,7 +2631,6 @@
       "title": "Bumblebee Malware Attack Analysis: Why It’s Back | Proofpoint US"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R024.pdf",
       "pdf_sha256": "715b2932cddd20d4c80959f2bab42f87de99bfe379f12e4c532fbd0a055d30ac",
@@ -2865,7 +2641,6 @@
       "title": "Attackers Unleash TeamFiltration: Account Takeover Campaign (UNK_SneakyStrike) Leverages Popular Pentesting Tool | Proofpoint US"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R025.pdf",
       "pdf_sha256": "ee2a4c5075411cac50794775cfae1cce3b735c1fff021849da91ff165ec808d5",
@@ -2876,7 +2651,6 @@
       "title": "CoGUI Phish Kit Targets Japan with Millions of Messages | Proofpoint US"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R026.pdf",
       "pdf_sha256": "dd06e145e6cf4cce55acc1cba1fcdbab829c5a477bcd49cd8c656ed657abf658",
@@ -2887,7 +2661,6 @@
       "title": "Remote Monitoring and Management (RMM) Tooling Increasingly an Attacker’s First Choice | Proofpoint US"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R027.pdf",
       "pdf_sha256": "867ce5629472bc991964404765362a7049fe3e33138a0a5d4b317157403329a0",
@@ -2898,7 +2671,6 @@
       "title": "SugarGh0st RAT Targets American AI Experts | Proofpoint US"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R028.pdf",
       "pdf_sha256": "789bc3856ced07f286dee7da41277a26b18d9392c66c82f12b5a383a2b9df1ef",
@@ -2909,7 +2681,6 @@
       "title": "Inside the Latest Taxation Scam: Tactics Revealed | Proofpoint US"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R029.pdf",
       "pdf_sha256": "47ba439953a87178ea6d1c8b976a5b5f0784faa9446568dfe982ed11efa15bf0",
@@ -2920,7 +2691,6 @@
       "title": "CL-STA-1062 Targets Southeast Asian Governments and Critical Infrastructure"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R030.pdf",
       "pdf_sha256": "5ef0a38a05894f7ffce9c55fef3566e4e592c4d9fa8c405a7a72615c313c06c0",
@@ -2931,7 +2701,6 @@
       "title": "Tracking TamperedChef Clusters via Certificate and Code Reuse"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R031.pdf",
       "pdf_sha256": "c00a6e3d24e363d7b618600c8ee56f25477a111d91514cf2b7498b41a30a4e67",
@@ -2942,7 +2711,6 @@
       "title": "VShell and SparkRAT Observed in Exploitation of BeyondTrust Critical Vulnerability (CVE-2026-1731)"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R032.pdf",
       "pdf_sha256": "01347debedb0fba12bf8bbe2fc2671ebdfd27ec8158d6cc4aa50be8aa3647aa3",
@@ -2953,7 +2721,6 @@
       "title": "A Peek Into Muddled Libra’s Operational Playbook"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R033.pdf",
       "pdf_sha256": "b96a0a5a46fc187be9b13702b4a05b5d5fb2039e0dcf635a401d60f7cec1c136",
@@ -2964,7 +2731,6 @@
       "title": "HelloNet campaign: a threat via the ViPNet update system | Securelist"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R034.pdf",
       "pdf_sha256": "79ae4533d824bf56c0946323efbb913d0bc775e6d2169df813f155eb6216038a",
@@ -2975,7 +2741,6 @@
       "title": "Bit ByBit - emulation of the DPRK's largest cryptocurrency heist — Elastic Security Labs"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R035.pdf",
       "pdf_sha256": "0c9f31144184f3c6293469bfbd4ae3b33a77621eca84ffd269a112bee79da604",
@@ -2986,7 +2751,6 @@
       "title": "Fake Installers to Monero: A Multi-Tool Mining Operation — Elastic Security Labs"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R036.pdf",
       "pdf_sha256": "51f95b368685c0a099504ecf722f350086e1b6c9d2f548b68bd4b5a6b3933760",
@@ -2997,7 +2761,6 @@
       "title": "BADIIS to the Bone: New Insights to a Global SEO Poisoning Campaign — Elastic Security Labs"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R037.pdf",
       "pdf_sha256": "258be7b4bf0aebaab9b6c000ddbdab70e9673aaff6afd3dc7b898d095839d9b1",
@@ -3008,7 +2771,6 @@
       "title": "Contagious Interview malware in SVG images: DPRK campaign — Elastic Security Labs"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R038.pdf",
       "pdf_sha256": "e29ad1b994f068bcb0da4cbcb731f587203bd886b55f091ed161fb9f611420c5",
@@ -3019,7 +2781,6 @@
       "title": "TOLLBOOTH: What's yours, IIS mine — Elastic Security Labs"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R039.pdf",
       "pdf_sha256": "069bf5f6e4b75c6425f434e209ddf2cfdb93defde58124b812ecaea62a17b7b2",
@@ -3030,7 +2791,6 @@
       "title": "You've Got Malware: FINALDRAFT Hides in Your Drafts — Elastic Security Labs"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": false,
       "pdf_file": "reports/PRO-FULL-R040.pdf",
       "pdf_sha256": "568e71af96dc66236930b9ae68b6084d1fe147c9e3753fba54fa69a0bfdfb4e0",
@@ -3041,7 +2801,6 @@
       "title": "RONINGLOADER: DragonBreath’s New Path to PPL Abuse — Elastic Security Labs"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": true,
       "pdf_file": "reports/PRO-FULL-R041.pdf",
       "pdf_sha256": "84f946055ea57283a2a525df130ecc39914b0e43d54fdc3a82605a977f22a632",
@@ -3052,7 +2811,6 @@
       "title": "ESET APT Activity Report Q4 2025-Q1 2026"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": true,
       "pdf_file": "reports/PRO-FULL-R042.pdf",
       "pdf_sha256": "a61f12316a3eaa9c958a6e69d997711db82fa0e6675ceefb73c11994c1bf4b57",
@@ -3063,7 +2821,6 @@
       "title": "ESET APT Activity Report Q2 2025-Q3 2025"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": true,
       "pdf_file": "reports/PRO-FULL-R043.pdf",
       "pdf_sha256": "5f6684dbd762a20829f351b7d702118fb3ee962ce0eba4df15f11d2c51fa6d36",
@@ -3074,7 +2831,6 @@
       "title": "ESET APT Activity Report Q4 2024-Q1 2025"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": true,
       "pdf_file": "reports/PRO-FULL-R044.pdf",
       "pdf_sha256": "ff5d3e3001b430ee8961a22562fce9fef66082df835adbe39a1cdd099d80b06c",
@@ -3085,7 +2841,6 @@
       "title": "ESET APT Activity Report Q2 2024-Q3 2024"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": true,
       "pdf_file": "reports/PRO-FULL-R045.pdf",
       "pdf_sha256": "53544da59173c3bdb09cc016ba673f47ab5de6e924a33f5471a4d4ac4c004c15",
@@ -3096,7 +2851,6 @@
       "title": "ESET APT Activity Report Q4 2023-Q1 2024"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": true,
       "pdf_file": "reports/PRO-FULL-R046.pdf",
       "pdf_sha256": "e6d1090850f10ebc3c7424384e7fc209d04b5cdda4d17b7b0cdaebd48fea23e5",
@@ -3107,7 +2861,6 @@
       "title": "ESET APT Activity Report Q2 2023-Q3 2023"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": true,
       "pdf_file": "reports/PRO-FULL-R047.pdf",
       "pdf_sha256": "d9065f345f4b4e89634c08d638465e0d430e22ccdfb042ba6d58ff330496069b",
@@ -3118,7 +2871,6 @@
       "title": "ESET APT Activity Report Q4 2022-Q1 2023"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": true,
       "pdf_file": "reports/PRO-FULL-R048.pdf",
       "pdf_sha256": "5d7602af572d46ab41fd778f863ab8b10461c56f7ef450af9463663e0d34ae71",
@@ -3129,7 +2881,6 @@
       "title": "ESET APT Activity Report T3 2022"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": true,
       "pdf_file": "reports/PRO-FULL-R049.pdf",
       "pdf_sha256": "cea700043700231e2706cc33873992b8a7cffbb04190af3de33a001f36339ab4",
@@ -3140,7 +2891,6 @@
       "title": "ESET APT Activity Report T2 2022"
     },
     {
-      "collection_partition": "prospective_v1",
       "metadata_errata_applied": true,
       "pdf_file": "reports/PRO-FULL-R050.pdf",
       "pdf_sha256": "1f88c875a434e901e7ab218a205f1a7d9015ce0e11e754d5db3c8ef81fc02119",
@@ -3151,5 +2901,5 @@
       "title": "ESET Threat Report T1 2022"
     }
   ],
-  "schema": "iav-cti-public-source-manifest-v2"
+  "schema": "iav-cti-public-source-manifest-v3"
 }
